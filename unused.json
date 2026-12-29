@@ -1,0 +1,32 @@
+  [
+      {
+    "title": "Shoreline Low Tide",
+    "date": "Feb 20-22",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
+    "image": "images/sllt.png",
+    "link": "https://www.danceplace.com/index/no/14471/ShoreLINE+_+Country+Swing+LOW+TIDE-February+2026-Sanford_+FL-United+States-Country+Dance+event"
+  },
+  
+  {
+    "title": "Denim & Diamonds Shinedown",
+    "date": "Feb 27-Mar 1",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/dnd.jpg",
+    "link": "https://www.danceplace.com/index/no/15177/Misschif_s+Denim+_+Diamonds+Shinedown-2026-Knoxville_+TN-United+States-Country+Dance+event"
+  },
+   /*
+  {
+    "title": "Country Cooldown",
+    "date": "Jan 23-25",
+    "style": ["MCS", "CSDC"],
+    "tags": ["Country Swing", "CSDC"],
+    "image": "images/dogwood.png",
+    "link": "https://www.danceplace.com/index/no/16175/Country+Cool+Down+-2026-Norfolk_+VA-United+States-Country+Dance+event"
+  },
+  */
+
+  ]
+
+  
