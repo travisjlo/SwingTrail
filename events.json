@@ -75,12 +75,124 @@
     "link": "https://www.danceplace.com/index/no/16745/The+Edge+Dance+Event-2027-Del+Mar_+CA-United+States-Country+Dance+event"
   },
   {
-    "title": "Steal A Dance",
-    "date": "Apr 15-18",
+    "title": "The Chicago Classic Showdown",
+    "date": "Mar 18-21",
+    "style": ["WCS", "CSDC"],
+    "tags": ["WCS", "CSDC"],
+    "image": "images/Chiclassic.png",
+    "link": "https://thechicagoclassic.com/registration/"
+  },
+  {
+    "title": "Sunshine' N Line",
+    "date": "Mar 25-29",
+    "style": ["WCS", "CSDC"],
+    "tags": ["WCS", "CSDC"],
+    "image": "images/sunshine.png",
+    "link": "https://sunshinenline.com/buy-tickets/"
+  },
+  {
+    "title": "Tucson Dance Festival",
+    "date": "Apr 1-4",
+    "style": ["WCS", "NCDC"],
+    "tags": ["WCS", "NCDC"],
+    "image": "images/tdf.png",
+    "link": "https://tucsondancefestival.com/register"
+  },
+  {
+    "title": "Amplify 208",
+    "date": "Apr 1-4",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
+    "image": "images/amplify.png",
+    "link": "https://www.danceplace.com/index/no/17520/Amplify+208-2027-Boise_+ID-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Swivel & Swing Dance Event",
+    "date": "Apr 2-4",
     "style": ["MCS", "NCDC"],
     "tags": ["MCS", "NCDC"],
+    "image": "images/SAS.png",
+    "link": "https://www.danceplace.com/index/no/17267/Swivel+and+Swing-2027-Loveland_+CO-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Megaswing",
+    "date": "Apr 2-4",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
+    "image": "images/mega.png",
+    "link": "https://howsmydancing.firebaseapp.com/event-profile.html?event=megaswing"
+  },
+  {
+    "title": "ATLAS Dance Competition",
+    "date": "Apr 9-11",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/atlas.png",
+    "link": "https://www.danceplace.com/index/no/18087/A_T_L_A_S_-2027-Atlanta_+GA-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Steal A Dance",
+    "date": "Apr 15-18",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
     "image": "images/sad.png",
     "link": "https://www.danceplace.com/index/no/17523/Steal+A+Dance+Convention-2027-Tucson_+AZ-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Praise Dance Fest",
+    "date": "Apr 23-25",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
+    "image": "images/praise.png",
+    "link": "https://www.danceplace.com/index/no/17880/Praise+Dance+Fest-2027-Anderson_+CA-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Calgary Dance Stampede",
+    "date": "Apr 29- May 2",
+    "style": ["WCS", "NCDC"],
+    "tags": ["WCS", "NCDC"],
+    "image": "images/cds.png",
+    "link": "https://www.countrydancedirector.com/CalgaryDanceStampede/SignIn.aspx"
+  },
+  {
+    "title": "Country May Day V2",
+    "date": "Apr 30- May 3",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
+    "image": "images/qc.png",
+    "link": "https://www.danceplace.com/index/no/16934/Country+May+Day+_+Vol+2-2027-Charlotte_+NC-United+States-Country+Swing+Dance+event"
+  },
+  {
+    "title": "Saltland",
+    "date": "May 14-16",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/saltland.png",
+    "link": "https://www.danceplace.com/index/no/18027/Salt+Land-2027-Salt+Lake+City_+UT-United+States-Country+Swing+Dance+event"
+  },
+  {
+    "title": "Rowdy Fest",
+    "date": "May 14-16",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/RFD.png",
+    "link": "https://www.danceplace.com/index/no/16986/Zoo+Crew+Dance+Rowdy+Fest-2027-Flagstaff_+AZ-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Boots On The Coast",
+    "date": "May 27-30",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/boots.png",
+    "link": "https://www.danceplace.com/index/no/17962/Boots+on+The+Coast-2027-Irvine_+CA-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Shoreline",
+    "date": "June 4-6",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
+    "image": "images/sllt.png",
+    "link": "https://www.danceplace.com/index/no/17189/ShoreLINE+_+Country+Swing-2027-Orlando_+FL-United+States-Country+Dance+event"
   },
   {
     "title": "Forever Country Dance Jam",
@@ -89,8 +201,31 @@
     "tags": ["MCS", "NCDC"],
     "image": "images/fcdj.png",
     "link": "https://www.danceplace.com/index/no/17266/Forever+Country+Dance+Jam-2027-Dallas_+Tx-United+States-Country+Dance+event"
+  },
+  {
+    "title": "The Showdown V4",
+    "date": "June 17-20",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
+    "image": "images/showdown.png",
+    "link": "https://www.danceplace.com/index/no/17184/The+Showdown+Vol_+4-2027-Raleigh_+NC-United+States-Country+Swing+Dance+event"
+  },
+  {
+    "title": "Phoenix 4th of July",
+    "date": "July 2nd",
+    "style": ["WCS", "CSDC"],
+    "tags": ["WCS", "CSDC"],
+    "image": "images/p4j.png",
+    "link": "https://phoenix4thofjuly.com/register/"
+  },
+  {
+    "title": "Yesss!! Nationals",
+    "date": "Jul 14-18",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/Yesss.png",
+    "link": "https://www.danceplace.com/index/no/17297/YESSS__+Dance+Convention+_+National+Competition-2027-Scottsdale_+AZ-United+States-Country+Swing+Dance+event"
   }
-
   
 
 ]

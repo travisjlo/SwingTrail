@@ -16,7 +16,6 @@
     "image": "images/dnd.jpg",
     "link": "https://www.danceplace.com/index/no/15177/Misschif_s+Denim+_+Diamonds+Shinedown-2026-Knoxville_+TN-United+States-Country+Dance+event"
   },
-   /*
   {
     "title": "Country Cooldown",
     "date": "Jan 23-25",
@@ -25,33 +24,8 @@
     "image": "images/dogwood.png",
     "link": "https://www.danceplace.com/index/no/16175/Country+Cool+Down+-2026-Norfolk_+VA-United+States-Country+Dance+event"
   },
-  */
 
     
-  {
-    "title": "Tucson Dance Festival",
-    "date": "Apr 2-5",
-    "style": ["WCS", "NCDC"],
-    "tags": ["WCS", "NCDC"],
-    "image": "images/tdf.png",
-    "link": "https://tucsondancefestival.com/register"
-  },
-  {
-    "title": "Sunshine 'N Line",
-    "date": "Apr 2-5",
-    "style": ["MCS", "CSDC"],
-    "tags": ["MCS", "CSDC"],
-    "image": "images/snl.png",
-    "link": "https://sunshinenline.com/buy-tickets/"
-  },
-  {
-    "title": "Calgary Dance Stampede",
-    "date": "Apr 9-12",
-    "style": ["WCS", "NCDC"],
-    "tags": ["WCS", "NCDC"],
-    "image": "images/cds.png",
-    "link": "https://www.countrydancedirector.com/CalgaryDanceStampede/SignIn.aspx"
-  },
   {
     "title": "Love Your Dance Spring Workshop & Comp",
     "date": "Apr 18",
@@ -68,14 +42,7 @@
     "image": "images/Stoneys.jpg",
     "link": "https://www.tixr.com/groups/stoneysrockincountry/events/stoney-s-dance-showdown-qualifier-round-1-181814"
   },
-  {
-    "title": "Country May Day",
-    "date": "May 1-3",
-    "style": ["MCS", "CSDC"],
-    "tags": ["MCS", "CSDC"],
-    "image": "images/qc.png",
-    "link": "https://www.danceplace.com/index/no/16374/QC+Swing+_+Country+May+Day-2026-Charlotte_+NC-United+States-Country+Swing+Dance+event"
-  },
+  
   {
     "title": "Dance Nash Aftermath",
     "date": "May 8-10",
@@ -84,38 +51,10 @@
     "image": "images/dna.png",
     "link": "https://www.danceplace.com/index/no/16408/DNA-2026-Nashville_+TN-United+States-Country+Swing+Dance+event"
   },
-  {
-    "title": "Rowdy Fest",
-    "date": "May 16-17",
-    "style": ["MCS", "NCDC"],
-    "tags": ["MCS", "NCDC"],
-    "image": "images/RFD.png",
-    "link": "https://www.danceplace.com/index/no/14814/Zoo+Crew+Dance+Rowdy+Fest-2026-Flagstaff_+AZ-United+States-Country+Swing+Dance+event"
-  },
-  {
-    "title": "Boots On The Coast",
-    "date": "May 29-31",
-    "style": ["MCS", "NCDC"],
-    "tags": ["MCS", "NCDC"],
-    "image": "images/boots.png",
-    "link": "https://www.danceplace.com/index/no/16422/Boots+On+The+Coast-2026-Long+Beach_+CA-United+States-Country+Swing+Dance+event"
-  },
-  {
-    "title": "The Showdown",
-    "date": "June 12-14",
-    "style": ["MCS", "CSDC"],
-    "tags": ["MCS", "CSDC"],
-    "image": "images/showdown.png",
-    "link": "https://www.danceplace.com/index/no/16423/The+Showdown+-2026-Raleigh_+NC-United+States-Country+Swing+Dance+event"
-  },
-  {
-    "title": "Swivel & Swing Dance Event",
-    "date": "June 12-14",
-    "style": ["MCS", "NCDC"],
-    "tags": ["MCS", "NCDC"],
-    "image": "images/SAS.png",
-    "link": "https://www.danceplace.com/index/no/15680/Swivel+and+Swing-2026-Loveland_+CO-United+States-Country+Dance+event"
-  },
+
+  
+
+ 
   {
     "title": "Ask Me To Dance Event",
     "date": "June 12-14",
@@ -124,14 +63,7 @@
     "image": "images/amtd.png",
     "link": "https://www.danceplace.com/index/no/16870/Ask+Me+To+Dance+Event-2026-Austin_+TX-United+States-Country+Two+Step+Dance+event?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnvxeZJpitOjQ7RZ3ZXVdhKWdcf0Nym7QS94_c9L_sQGjkRKYIACfG2InRyrk_aem_0m8PpA4DUf12oMKUHljyqA"
   },
-  {
-    "title": "Shoreline High Tide",
-    "date": "June 19-21",
-    "style": ["MCS", "CSDC"],
-    "tags": ["MCS", "CSDC"],
-    "image": "images/sllt.png",
-    "link": "https://www.danceplace.com/index/no/15429/ShoreLINE+_+Country+Swing+High+Tide-2026-Sanford_+FL-United+States-Country+Dance+event"
-  },
+ 
   {
     "title": "St.Louis Stomp",
     "date": "Jun 26-28",
@@ -140,14 +72,7 @@
     "image": "images/sls.png",
     "link": "https://www.danceplace.com/index/no/16157/St_+Louis+Stomp-2026-St+Louis_+MO-United+States-Country+Dance+event"
   },
-  {
-    "title": "Phoenix 4th of July",
-    "date": "July 2nd",
-    "style": ["WCS", "CSDC"],
-    "tags": ["WCS", "CSDC"],
-    "image": "images/p4j.png",
-    "link": "https://phoenix4thofjuly.com/register/"
-  },
+  
   {
     "title": "Stoney's Dance Showdown Q2",
     "date": "July 12",
@@ -156,14 +81,7 @@
     "image": "images/Stoneys.jpg",
     "link": "https://www.danceplace.com/book/it/16913"
   },
-  {
-    "title": "Yesss!! Nationals",
-    "date": "Jul 16-19",
-    "style": ["MCS", "NCDC"],
-    "tags": ["MCS", "NCDC"],
-    "image": "images/Yesss.png",
-    "link": "https://www.danceplace.com/index/no/15609/YESSS__+Dance+Convention+_+National+Competition-2026-Scottsdale_+AZ-United+States-Country+Swing+Dance+event"
-  },
+ 
   {
     "title": "Florida Dance Magic",
     "date": "Jul 24-26",
