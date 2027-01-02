@@ -27,11 +27,18 @@
     "title": "PNW Stompede Dance Festival",
     "date": "Jan 14-17",
     "style": ["MCS", "NCDC"],
-    "tags": ["Country Swing", "NCDC"],
+    "tags": ["MCS", "NCDC"],
     "image": "images/pnw.webp",
     "link": "https://www.danceplace.com/index/no/16402/PNW+Stompede+Dance+Festival+-2027-Tigard_+OR-United+States-Country+Dance+event"
   },
- 
+  {
+    "title": "Rowdys Invitational",
+    "date": "Jan 23-24",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/rowdys.png",
+    "link": "https://www.danceplace.com/index/no/17380/The+Rowdys+Invitational-2027-Houston_+TX-United+States-Country+Dance+event"
+  },
   {
     "title": "Bay Area Dance Event",
     "date": "Jan 29-31",
@@ -57,8 +64,7 @@
     "image": "images/rhine.png",
     "link": "https://www.danceplace.com/index/no/17322/Rhinestone+Dance+Fest-2027-Greenville_+SC-United+States-Country+Dance+event"
   },
-
-   {
+  {
     "title": "Love Your Dance",
     "date": "Feb 26-27",
     "style": ["MCS", "NCDC"],
