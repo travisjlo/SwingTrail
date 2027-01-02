@@ -64,14 +64,7 @@
     "link": "https://www.danceplace.com/index/no/16870/Ask+Me+To+Dance+Event-2026-Austin_+TX-United+States-Country+Two+Step+Dance+event?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnvxeZJpitOjQ7RZ3ZXVdhKWdcf0Nym7QS94_c9L_sQGjkRKYIACfG2InRyrk_aem_0m8PpA4DUf12oMKUHljyqA"
   },
  
-  {
-    "title": "St.Louis Stomp",
-    "date": "Jun 26-28",
-    "style": ["MCS", "NCDC"],
-    "tags": ["MCS", "NCDC"],
-    "image": "images/sls.png",
-    "link": "https://www.danceplace.com/index/no/16157/St_+Louis+Stomp-2026-St+Louis_+MO-United+States-Country+Dance+event"
-  },
+  
   
   {
     "title": "Stoney's Dance Showdown Q2",
@@ -82,14 +75,7 @@
     "link": "https://www.danceplace.com/book/it/16913"
   },
  
-  {
-    "title": "Florida Dance Magic",
-    "date": "Jul 24-26",
-    "style": ["WCS", "CSDC"],
-    "tags": ["WCS", "CSDC"],
-    "image": "images/fdm.png",
-    "link": "https://floridadancemagic.com/registration/"
-  },
+ 
   {
     "title": "Forever Country Dance Splash",
     "date": "Jul 24-26",
@@ -98,14 +84,7 @@
     "image": "images/fcdj.png",
     "link": "https://www.danceplace.com/index/no/16727/Forever+Country+Dance+Splash-2026-Irving_+TX-United+States-Country+Dance+event"
   },
-  {
-    "title": "Arizona Dance Classic",
-    "date": "Jul 30-Aug 2",
-    "style": ["WCS", "NCDC"],
-    "tags": ["WCS", "NCDC"],
-    "image": "images/adc.png",
-    "link": "https://arizonadanceclassic.com/registration"
-  },
+
   {
     "title": "Love Your Dance Summer Workshop & Comp",
     "date": "Aug 7-9",
@@ -122,22 +101,8 @@
     "image": "images/beehive.png",
     "link": ""
   },
-  {
-    "title": "Nashville Dance Fest",
-    "date": "Sep 4-6",
-    "style": ["MCS", "CSDC"],
-    "tags": ["MCS", "CSDC"],
-    "image": "images/ndf.png",
-    "link": ""
-  },
-  {
-    "title": "South Bay Dance Fling",
-    "date": "Sep 7",
-    "style": ["WCS", "NCDC"],
-    "tags": ["WCS", "NCDC"],
-    "image": "images/southbay.png",
-    "link": "https://sbdf.dance/registration-for-sbdf-2025/"
-  },
+  
+ 
   {
     "title": "Utah Dance Fest",
     "date": "Sep 17-20",
@@ -154,30 +119,9 @@
     "image": "images/sad.png",
     "link": "https://www.danceplace.com/index/no/16910/Steal+A+Dance+Lite-2026-Tucson_+AZ-United+States-Country+Dance+event"
   },
-  {
-    "title": "Sac Town Hoedown",
-    "date": "Sep 25-27",
-    "style": ["MCS", "NCDC"],
-    "tags": ["MCS", "NCDC"],
-    "image": "images/sth.jpg",
-    "link": "https://www.danceplace.com/index/no/15915/Sac+Town+Hoedown+and+Fall+Festival-2026-Sacramento_+CA-United+States-Country+Dance+event"
-  },
-  {
-    "title": "Moovmnt",
-    "date": "Sep 25-27",
-    "style": ["MCS", "NCDC"],
-    "tags": ["MCS", "NCDC"],
-    "image": "images/moo.png",
-    "link": "https://www.danceplace.com/index/no/15884/MOOVMNT-2026-Wake+Forest_+NC-United+States-Country+Dance+event"
-  },
-  {
-    "title": "Calgary Town Open",
-    "date": "Sep 24-27",
-    "style": ["WCS", "CSDC"],
-    "tags": ["WCS", "CSDC"],
-    "image": "images/calg.png",
-    "link": "https://ctodance.ca/tks/"
-  },
+  
+ 
+
   {
     "title": "Stoney's Dance Showdown Q3",
     "date": "Sep 27",

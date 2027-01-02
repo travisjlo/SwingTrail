@@ -225,7 +225,73 @@
     "tags": ["MCS", "NCDC"],
     "image": "images/Yesss.png",
     "link": "https://www.danceplace.com/index/no/17297/YESSS__+Dance+Convention+_+National+Competition-2027-Scottsdale_+AZ-United+States-Country+Swing+Dance+event"
+  },
+  {
+    "title": "Florida Dance Magic",
+    "date": "Jul 22-25",
+    "style": ["WCS", "CSDC"],
+    "tags": ["WCS", "CSDC"],
+    "image": "images/fdm.png",
+    "link": "https://floridadancemagic.com/registration/"
+  },
+  {
+    "title": "Raleigh Afterglow",
+    "date": "Aug 6-8",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/afterglow.png",
+    "link": "https://www.danceplace.com/index/no/17853/Raleigh+Afterglow-2027-Raleigh_+NC-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Arizona Dance Classic",
+    "date": "Aug 5-8",
+    "style": ["WCS", "NCDC"],
+    "tags": ["WCS", "NCDC"],
+    "image": "images/adc.png",
+    "link": "https://arizonadanceclassic.com/registration"
+  },
+   {
+    "title": "Nashville Dance Fest",
+    "date": "Aug 13-15",
+    "style": ["MCS", "CSDC"],
+    "tags": ["MCS", "CSDC"],
+    "image": "images/ndf.png",
+    "link": "https://www.tixr.com/groups/nashvilledancefest/events/nashville-dance-fest-vol-5-206118"
+  },
+  {
+    "title": "St.Louis Stomp",
+    "date": "Aug 26-29",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/sls.png",
+    "link": "https://www.danceplace.com/index/no/17963/St_+Louis+Stomp-2027-St+Louis_+MI-United+States-Country+Dance+event"
+  },
+  {
+    "title": "South Bay Dance Fling",
+    "date": "Sep 2-6",
+    "style": ["WCS", "NCDC"],
+    "tags": ["WCS", "NCDC"],
+    "image": "images/southbay.png",
+    "link": "https://sbdf.dance/registration-for-sbdf-2025/"
+  },
+  {
+    "title": "Moovmnt",
+    "date": "Sep 24-26",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/moo.png",
+    "link": "https://www.danceplace.com/index/no/17825/MOOVMNT-2027-Wake+Forest_+NC-United+States-Country+Dance+event"
+  },
+  {
+    "title": "Sac Town Hoedown",
+    "date": "Oct 22-24",
+    "style": ["MCS", "NCDC"],
+    "tags": ["MCS", "NCDC"],
+    "image": "images/sth.jpg",
+    "link": "https://www.danceplace.com/index/no/18077/Sac+Town+Hoedown-2027-Sacramento_+CA-United+States-Country+Dance+event"
   }
+ 
+
   
 
 ]
